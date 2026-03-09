@@ -20,6 +20,8 @@ requests = "^2.31.0"
 [tool.poetry.group.dev.dependencies]
 pytest = "^7.2.1"
 mypy = "^1.7.1"
+pytest-cov = "^7.0.0"
+pytest-mock = "^3.15.1"
 
 [tool.poetry.scripts]
 rippling = "rippling_cli.cli.main:cli"
